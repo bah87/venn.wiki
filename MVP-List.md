@@ -10,7 +10,7 @@
 1. News Feed
 
 ## Bonus Features
-1. Notifications (Tommy Pickles commented on your wall)
+1. Notifications
 1. Likes
 1. Comments on a comment
 1. Search
