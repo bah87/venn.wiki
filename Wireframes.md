@@ -6,3 +6,6 @@
 
 ## News Feed
 ![NewsFeed](https://github.com/bah87/venn/raw/master/app/assets/images/NewsFeed.png)
+
+## User Search
+![UserSearch](https://github.com/bah87/venn/raw/master/app/assets/images/UserSearch.png)
