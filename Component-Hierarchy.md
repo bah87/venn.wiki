@@ -1,3 +1,8 @@
+## General
+* `App`
+  * `NavBar`
+  * `MainPage` (all other components are rendered inside here)
+
 ## Session Form
 * `SessionFormContainer`
   * `SessionForm`
@@ -21,4 +26,7 @@
 ![NewsFeed](https://github.com/bah87/venn/raw/master/app/assets/images/NewsFeed.png)
 
 ## User Search
+* `UserSearchIndexContainer`
+  * `UserSearchIndex`
+    * `UserSearchIndexItem`
 ![UserSearch](https://github.com/bah87/venn/raw/master/app/assets/images/UserSearch.png)
