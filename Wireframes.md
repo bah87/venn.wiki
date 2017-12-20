@@ -5,3 +5,4 @@
 ![Profile](https://github.com/bah87/venn/raw/master/app/assets/images/Profile.png)
 
 ## News Feed
+![NewsFeed](https://github.com/bah87/venn/raw/master/app/assets/images/NewsFeed.png)
