@@ -2,3 +2,4 @@
 ![SessionForm](https://github.com/bah87/venn/blob/master/app/assets/images/SessionForm.png)
 
 ## Profile
+![Profile](https://github.com/bah87/venn/raw/master/app/assets/images/Profile.png)
