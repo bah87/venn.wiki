@@ -1,59 +1,71 @@
 ```
 {
   entities: {
-    chirps: {
+    posts: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
+        body: "venn is cool!",
+        img_url: "",
+        author_id: 3,
+        likes: 3,
+        liker_ids: [2, 7, 23],
+        comment_ids: [8, 9, 17, 4],
         current_user_likes: false
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
-      },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+      }
+    },
+    comments: {
+      1: {
+        id: 1,
+        body: "I love it!!!",
+        img_url: "",
+        author_id: 11,
+        post_id: 1,
+        likes: 0,
+        liker_ids: [],
+        comment_ids: [],
+        current_user_likes: false
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      9: {
+        id: 9,
+        full_name: "Brendan Higgins",
+        img_url: "",
+        birthday: "12/17/1991",
+        post_ids: [41, 18, 79, 12, 7, 81]
       }
-      23: {
-        id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+    },
+    friend_requests: {
+      1: {
+        id: 1,
+        requestor_id: 3
+      }
+    },
+    notifications: {
+      1: {
+        id: 1,
+        post_id: 9,
+        related_user_id: 14,
+        type: 'Like'
       }
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    modals: [],
+    dropdowns: []
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    postForm: ["Post body cannot be blank"],
+    commentForm: ["Comment body cannot be blank"]
   },
   session: {
-    id: 57,
-    username: "blue_hawk",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    id: 9,
+    full_name: "Brendan Higgins",
+    img_url: "",
+    friend_ids: [2, 8, 11, 12, 29, 33, 37, 48],
+    friend_request_ids: [10, 19]
   }
 }
 ```
