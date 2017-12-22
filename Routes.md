@@ -23,15 +23,15 @@
 * `GET /api/feed` - retrieve all posts/comments of user and user's friends
 
 ### posts
-* ``
-* ``
-* ``
-* ``
+* `GET /api/posts` - return posts and comments requested
+* `POST /api/posts` - create post
+* `PATCH /api/posts/:postId` - edit post
+* `DELETE /api/posts/:postId` - delete post
 
 ### comments
-* ``
-* ``
-* ``
+* `POST /api/comments` - create comment
+* `PATCH /api/comments/:commentId` - edit comment
+* `DELETE /api/comments/:commentId` - delete comment
 
 ### likes
 * ``
