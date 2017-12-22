@@ -8,25 +8,42 @@
 
 ***
 ## API Endpoints
-### feed
-
+### session
+* ``
+* ``
 
 ### users
+* ``
+* ``
+* `` 
+* ``
 
-
-### session
-
-
-### friendships
-
+### feed
+* ``
 
 ### posts
-
+* ``
+* ``
+* ``
+* ``
 
 ### comments
-
+* ``
+* ``
+* ``
 
 ### likes
+* ``
+* ``
+* ``
+* ``
 
+### friendships
+* ``
+* ``
+* ``
+* ``
 
 ### notifications
+* ``
+* ``
