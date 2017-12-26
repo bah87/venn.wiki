@@ -3,7 +3,7 @@
   * `NavBar`
   * `MainPage` (all other components are rendered inside here)
 
-## Session Form
+## Sign Up / Sign In Page
 * `SessionFormContainer`
   * `SessionForm`
 * `NewUserFormContainer`
