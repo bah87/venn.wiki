@@ -1,3 +1,5 @@
+Venn is a social media app - a place to share, network and collaborate. Connect with friends and family, or go out on a limb and meet new people!
+
 ## Basic Features
 1. New account creation, login, and guest/demo login
 1. Production README
