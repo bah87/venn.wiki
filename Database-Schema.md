@@ -9,7 +9,9 @@
 | last_name | string | not null |
 | birth_date | date |  |
 | gender | string |  |
-| location | string |  |
+| hometown | string |  |
+| current_location | string |  |
+| occupation | string |  |
 | profile_pic_url | string |  |
 | cover_photo_url | string |  |
 | created_at | datetime | not null |
@@ -19,9 +21,9 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, primary key |
-| body |  |  |
-| author_id |  |  |
-| image_url |  |  |
+| body | string | not null |
+| author_id | integer | not null, indexed, foreign key (User) |
+| image_url | string |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -29,9 +31,10 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| body | string | not null |
+| author_id | integer | not null, indexed, foreign key (User) |
+| post_id | integer | not null, indexed, foreign key (Post) |
+| parent_comment_id | integer | indexed, foreign key (Comment) |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
