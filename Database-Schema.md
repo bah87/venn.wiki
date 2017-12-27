@@ -18,34 +18,49 @@
 ## `posts`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| id | integer | not null, primary key |
+| body |  |  |
+| author_id |  |  |
+| image_url |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ## `comments`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ## `likes`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ## `friends`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ## `notifications`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
