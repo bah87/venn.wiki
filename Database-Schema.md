@@ -42,9 +42,9 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| liker_id | integer | not null, indexed, foreign key (User) |
+| post_id | integer | indexed, foreign key (Post) |
+| comment_id | integer | indexed, foreign key (Comment) |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -52,9 +52,9 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| requestor_id | integer | not null, indexed, foreign key (User) |
+| receiver_id | integer | not null, indexed, foreign key (User) |
+| status | string | not null, included in ['pending','accepted','rejected'] |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -62,8 +62,8 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| creator_id | integer | not null, indexed, foreign key (User) |
+| receiver_id | integer | not null, indexed, foreign key (User) |
+| type | string | not null, included in ['post','comment','friend request','like'] |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
