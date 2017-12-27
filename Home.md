@@ -1,4 +1,4 @@
-Welcome to the Venn wiki!
+Venn Live (Heroku link will go here)
 
 * [Component Hierarchy](https://github.com/bah87/venn/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/bah87/venn/wiki/Database-Schema)
