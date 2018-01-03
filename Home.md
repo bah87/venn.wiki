@@ -1,4 +1,4 @@
-Venn Live (Heroku link will go here)
+Check it out: [https://venn-app.herokuapp.com/#/](Venn Live)
 
 * [Component Hierarchy](https://github.com/bah87/venn/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/bah87/venn/wiki/Database-Schema)
