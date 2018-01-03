@@ -1,4 +1,4 @@
-[https://venn-app.herokuapp.com/#/](Venn Live)
+[Check out the live version here!](https://venn-app.herokuapp.com/#/)
 
 * [Component Hierarchy](https://github.com/bah87/venn/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/bah87/venn/wiki/Database-Schema)
